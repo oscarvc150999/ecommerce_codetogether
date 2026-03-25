@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.css" integrity="sha512-IJEbgDEF70eKJRa0MY">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/styles.css">
+    <title>Antifashion Store</title>
+    <link rel="icon" type="image/png" href="img/af_logo.webp">
+</head>
+    
+<body>
+    <header class="header">
+        <img src="img/images.png" class="header__logo" alt="main_logo">
+        <section class="header__menu">
+            <nav class="header__nav">
+                <a class="header__link">Inicio</a>
+                <a class="header__link">Promociones</a>
+                <a class="header__link">Nuevos Productos</a>
+                <a class="header__link">Contacto</a>
+            </nav>
+
+            <section class="header__user">
+                <div class="carrito-icono">
+                    <img src="img/shopping-bag.svg" class="header__icon">
+                    <span id="contadorCarrito" class="contador">0</span>
+                </div>
+                <img src="img/users.svg" class="header__icon header__icon--user">
+            </section>
+        </section>
+    </header>
+
+     <main>
+
+        <article class="products">
+            <section class="products__item">
+                <img src="img/bucket.webp" class="products__img">
+                <p class="products__title">Bucket Negro</p>
+                <button class="products__btn">Agregar al carrito</button>
+            </section>
+
+            <section class="products__item">
+                <img src="img/casco.jpg" class="products__img">
+                <p class="products__title">Casco Negro</p>
+                <button class="products__btn">Agregar al carrito</button>
+            </section>
+
+            <section class="products__item">
+                <img src="img/gorra.webp" class="products__img">
+                <p class="products__title">Gorra negra</p>
+                <button class="products__btn">Agregar al carrito</button>
+            </section>
+
+            <section class="products__item">
+                <img src="img/gorra_1.jpg" class="products__img">
+                <p class="products__title">Gorra negra con logo</p>
+                <button class="products__btn">Agregar al carrito</button>
+            </section>
+
+            <section class="products__item">
+                <img src="img/llantas.webp" class="products__img">
+                <p class="products__title">Llantas blancas</p>
+                <button class="products__btn">Agregar al carrito</button>
+            </section>
+
+            <section class="products__item">
+                <img src="img/mochila.jpg" class="products__img products__img--backpack">
+                <p class="products__title">Mochila negra</p>
+                <button class="products__btn">Agregar al carrito</button>
+            </section>
+
+            <section class="products__item">
+                <img src="img/playera.webp" class="products__img products__img--tshirt">
+                <p class="products__title">Playera roja</p>
+                <button class="products__btn">Agregar al carrito</button>
+            </section>
+
+            <section class="products__item">
+                <img src="img/tabla.webp" class="products__img products__img--skate">
+                <p class="products__title">Tabla de skate</p>
+                <button class="products__btn">Agregar al carrito</button>
+            </section>
+
+            <section class="products__item">
+                <img src="img/trucks.webp" class="products__img">
+                <p class="products__title">Trucks uso rudo</p>
+                <button class="products__btn">Agregar al carrito</button>
+            </section>
+
+            <section class="products__item">
+                <img src="img/mochila_1.jpg" class="products__img products__img--backpack">
+                <p class="products__title">Mochila rosa</p>
+                <button class="products__btn">Agregar al carrito</button>
+            </section>
+
+            <section class="products__item">
+                <img src="img/skate.jpg" class="products__img  products__img--skate">
+                <p class="products__title">Tabla de skate calavera</p>
+                <button class="products__btn">Agregar al carrito</button>
+            </section>
+
+            <section class="products__item">
+                <img src="img/skate_1.jpg" class="products__img  products__img--skate">
+                <p class="products__title">Tabla de skate Genius</p>
+                <button class="products__btn">Agregar al carrito</button>
+            </section>
+
+
+        </article>
+
+        <section class="menu__playable">
+            <img src="img/32350.png" class="menu__close">
+            <a>Inicio</a>
+            <a>Promociones</a>
+            <a>Nuevos Productos</a>
+            <a>Contacto</a>
+        </section>
+
+        <section class = "shopping__cart">
+            <div class="shopping__cart-header">
+                <h3>Tu carrito</h3>
+            </div>
+
+            <ul id="listaCarrito"></ul>
+
+        </section>
+     </main>
+
+     <footer class="footer">
+        <section class="footer__menu">
+            <img src="img/phone.svg" class="footer__icon">
+            <p>Visitanos en nuestras sucursales para ver mas variedad de productos</p>
+            <img src="img/map-pin.svg" class="footer__icon">
+        </section>
+     </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,316 @@
+$mainColor: #000;
+$fontFamily: "Montserrat", Arial, Helvetica, sans-serif;
+$gap: 10px;
+$maxWidth: 100%;
+$mobileDevice: 480px;
+$tabletDevice: 1025px;
+
+
+%button{
+    display: block;
+    border: none;
+    background-color: $mainColor;
+    color: #fff;
+    border-radius: 40px;
+    width: $maxWidth;
+    padding: $gap $gap;
+    text-align: center;
+    font-weight: 400;
+    font-family: $fontFamily;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+
+@mixin flexBox{
+    display: flex;
+    justify-content: space-between;
+}
+
+body{
+    font-family: $fontFamily;
+    font-weight: 600;
+}
+
+header{
+    background-color: $mainColor;
+    width: $maxWidth;
+    @include flexBox;
+    gap: $gap;
+    box-sizing: border-box;
+    color: #fff;
+
+    .header__logo{
+        width: 140px;
+        cursor: pointer;
+    }
+
+    .header__menu{
+        display: flex;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .header__nav{
+        display: flex;
+        gap: 40px;
+        align-items: center;
+    }
+
+    .header__link{
+        cursor: pointer;
+    }
+
+    .header__user{
+        display: flex;
+        gap: 20px;
+        justify-content: space-between;
+        padding: 40px;
+    }
+
+    .header__icon{
+        filter: invert(1);
+        cursor: pointer;
+    }
+
+    .header__icon--user{
+        opacity: 0.4;
+    }
+
+}
+
+main{
+    .menu__playable {
+        width: 200px;
+        background-color: #000;
+        padding: 0px;
+        box-sizing: border-box;
+        height: 100%;
+        position: fixed;
+        left: 10;
+        top: 145px;
+        display: none;
+        .menu__close{
+            position: relative;
+            width: 30px;
+            left: 160px;
+            top: 10px;
+            cursor: pointer;
+        }
+    }
+
+    .menu__playable a {
+        display: block;
+        cursor: pointer;
+        padding: 12px 20px;
+        color: #fff;
+    }
+
+    .menu__playable.activo {
+      display: block;
+    }
+
+    .shopping__cart{
+        display: none;
+        width: 500px;
+        background-color: #bbb;
+        padding: 25px;
+        box-sizing: border-box;
+        height: 100%;
+        position: fixed;
+        right: 0;
+        top: 145px;
+        box-shadow: -19px -1px 22px -15px rgba(0, 0, 0, 0.30);
+    }
+
+    .shopping__cart.activo{
+        display: block;
+    }
+
+    .carrito__item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 15px;
+        }
+
+        .carrito__item img {
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+        border-radius: 6px;
+        }
+
+    article{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        width: 70%;
+        padding: 0 230px;
+        align-items: center;
+        gap: 30px;
+
+        section{
+            display: flex;
+            flex-direction: column;
+            align-items: center;  
+            justify-content: center; 
+            text-align: center;
+
+            .products__img{
+                width: 70%;
+                place-items: center;
+            }
+
+            .products__img--skate{
+                width: 19%;
+            }
+
+            .products__img--backpack{
+                width: 47%;
+            }
+
+            .products__img--tshirt{
+                width: 67%;
+            }
+
+            .products__title{
+                text-align: center;
+                font-size: 1.5rem;
+                font-weight: 600;
+            }
+
+            .products__btn{
+                @extend %button;
+            }
+        }
+    }
+}
+
+footer{
+
+    background-color: $mainColor;
+    color: #fff;
+    padding: $gap;
+    
+    section{
+        @include flexBox;
+
+        .footer__icon{
+            filter: invert(1);
+            padding: 15px;
+            cursor: pointer;
+        }
+    }
+
+}
+
+
+@media (max-width: $tabletDevice){
+    body{
+        background-color: #eee;
+    }
+
+    header{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        box-sizing: border-box;
+
+        .header__logo{
+            width: 90px;
+            padding: 20px;
+        }
+
+        .header__menu{
+            display: flex;
+            justify-content: space-between;
+        }
+
+        
+    }
+
+    main{
+
+        width: 810px;
+        padding: 20px;
+        margin-top: auto;
+
+        article{
+            display: grid;
+            padding: 20px;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-items: center;
+            gap: 10px;
+            padding: 65px;
+            border-bottom: 0px;
+        }
+
+
+        .shopping__cart{
+            display: none;
+            width: 500px;
+        }
+    }
+}
+
+
+
+
+@media (max-width: $mobileDevice){
+    body{
+        background-color: whitesmoke;
+    }
+
+    header{
+
+        width: 100%;
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        flex-direction: row;
+        align-items: center;
+
+        .header__logo{
+            width: 70px;
+            padding: 20px;
+        }
+
+        .header__menu{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+
+            .header__nav{
+            display: grid;
+            grid-template-columns: 1fr;
+            justify-content: center;
+            align-items: center;
+            font-size: small;
+            gap: 5px;
+            }
+        
+        }
+
+        
+    }
+
+    main{
+        article{
+            display: grid;
+            padding: 65px;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            border-bottom: 0px;
+        }
+
+
+        .shopping__cart{
+            display: none;
+            width: 300px;
+        }
+    }
+}
+
